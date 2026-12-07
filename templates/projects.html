@@ -1,0 +1,120 @@
+{% extends "base.html" %}
+
+{% block title %}Projects | Tristan Hoskins{% endblock %}
+
+{% block content %}
+<section class="page-intro">
+    <h1 class="main-heading">Projects</h1>
+    <div class="gold-rule"></div>
+</section>
+
+<section class="project-grid">
+
+    <article class="project-card no-media">
+        <div class="project-body">
+            <p class="project-info">Python | BSc IT, Year 2 | Data Structures and Algorithms</p>
+            <h2>SafeRoute Incident and Vehicle System</h2>
+            <p>A Python solution for a fictional road-safety company that takes in incident reports and looks up vehicles. The brief asked for the right data structure to be chosen for each requirement.</p>
+            <ul>
+                <li>Critical incidents are always dispatched before routine ones, and incidents of the same priority are dispatched in the order they arrived</li>
+                <li>Built with a heap-based priority queue and hash tables, including collision handling</li>
+                <li>Detects and handles three error situations, with test cases for normal and failure conditions</li>
+                <li><strong>Project mark: 88%</strong></li>
+            </ul>
+            <ul class="tags"><li>Python</li><li>Data structures</li><li>Testing</li></ul>
+            <div class="project-links">
+                <a class="project-link" href="https://github.com/TH57842/SafeRoute-Incident-and-Vehicle-System.git">View on GitHub</a>
+            </div>
+        </div>
+    </article>
+
+    <!-- Student Grade Calculator -->
+    <article class="project-card">
+        <div class="project-media">
+            <img src="{{ url_for('static', filename='images/mainMenu.png') }}"
+                 alt="Main menu of the Student Grade Calculator, with buttons to capture, view, search and close">
+        </div>
+        <div class="project-body">
+            <p class="project-info">Python | BSc IT, Year 2 | Programming in Python</p>
+            <h2>Student Grade Calculator</h2>
+            <p>A desktop application that captures student marks and calculates their overall grades.</p>
+            <ul>
+                <li>Stores student data in an SQLite database</li>
+                <li>Includes unit tests to check the calculations</li>
+                <li>Graphical interface built with Tkinter</li>
+                <li><strong>Received 80%</strong></li>
+            </ul>
+            <ul class="tags"><li>Python</li><li>Tkinter</li><li>SQLite</li><li>Unit testing</li></ul>
+            <div class="project-links">
+                <a class="project-link" href="https://github.com/TH57842/Student-Grade-Calculator-System.git">View on GitHub</a>
+            </div>
+        </div>
+    </article>
+
+    <!-- Course business website and app -->
+    <article class="project-card">
+        <div class="project-media">
+            <div class="img-row">
+                <img src="{{ url_for('static', filename='images/app.png') }}"
+                     alt="Home screen of the mobile app, showing a list of courses and a navigation bar at the bottom">
+                <img src="{{ url_for('static', filename='images/app2.png') }}"
+                     alt="Course details screen of the mobile app, with a navigation bar at the bottom">
+            </div>
+        </div>
+        <div class="project-body">
+            <p class="project-info">Web and mobile | Group project | Higher Certificate, work-integrated learning</p>
+            <h2>Course Business Website and Mobile App</h2>
+            <p>A multi-page website for a fictional course-offering business, rebuilt as a cross-platform mobile app.</p>
+            <ul>
+                <li>My role in the team was to rebuild the website as a mobile app, focusing mainly on functionality and navigation</li>
+                <li>The site was built with HTML5, CSS and JavaScript</li>
+                <li>The app was built with React Native and TypeScript, using stack-based navigation and native components</li>
+                <li>Delivered to a fictional client brief and presented to staff and lecturers</li>
+            </ul>
+            <ul class="tags"><li>HTML5</li><li>CSS</li><li>JavaScript</li><li>React Native</li><li>TypeScript</li></ul>
+            <div class="project-links">
+                <a class="project-link" href="https://github.com/TH57842/Course-Business-Application-Group-Project.git">View app on GitHub</a>
+                <a class="project-link secondary" href="https://github.com/TH57842/Course-Business-Website-Group-Project.git">View website on GitHub</a>
+            </div>
+        </div>
+    </article>
+
+    <!-- Non-profit website -->
+    <article class="project-card">
+        <div class="project-media">
+            <div class="img-stack">
+                <img src="{{ url_for('static', filename='images/website2.png') }}"
+                     alt="Home page of the fictional non-profit organisation website">
+                <img src="{{ url_for('static', filename='images/website3.png') }}"
+                     alt="Inner page of the non-profit organisation website">
+            </div>
+        </div>
+        <div class="project-body">
+            <p class="project-info">Website | Higher Certificate | Individual final project</p>
+            <h2>Fictional Non-Profit Organisation Website</h2>
+            <p>A multi-page website I designed and built on my own for a fictional non-profit organisation.</p>
+            <ul>
+                <li>Planned the pages and navigation myself</li>
+                <li>Focused on a user-friendly design with accessible features</li>
+                <li>Includes a navigation bar, social media links, a volunteer sign-up form, detailed inner pages and a footer</li>
+            </ul>
+            <ul class="tags"><li>HTML5</li><li>CSS</li></ul>
+            <div class="project-links">
+                <a class="project-link" href="https://th57842.github.io/Non-profit-organisation-Website/">View live site</a>
+                <a class="project-link secondary" href="https://github.com/TH57842/Non-profit-organisation-Website.git">View on GitHub</a>
+            </div>
+        </div>
+    </article>
+
+</section>
+
+<section class="coming-soon">
+    <h2>In progress</h2>
+    <div class="soon-row">
+        <div class="soon-card"><h3>Exam mark tracker</h3><p>An EduTech app that helps students track their marks.</p></div>
+        <div class="soon-card"><h3>Styling web app</h3><p>Outfit suggestions based on aesthetic and preferences.</p></div>
+        <div class="soon-card"><h3>Political data project</h3><p>A data story built from public political data.</p></div>
+        <div class="soon-card"><h3>Interview series</h3><p>Interviews filmed and edited by me.</p></div>
+    </div>
+</section>
+{% endblock %}

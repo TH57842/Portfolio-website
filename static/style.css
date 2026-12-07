@@ -1,0 +1,375 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: white;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Navigation bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 15px 50px;
+    background-color: #41161e;
+    position: relative;
+    width: 100%;
+    z-index: 100;
+}
+
+.nav-links a {
+    color: rgb(255, 253, 253);
+    text-decoration: none;
+    padding: 8px 15px;
+    font-size: 18px;
+    border-radius: 4px;
+}
+
+.nav-links a:hover {
+    background-color: #8f7171;
+}
+
+.nav-links a.active {
+    background-color: #8f7171;
+    font-weight: 600;
+}
+
+.search-container {
+    display: flex;
+}
+
+.search-container input {
+    padding: 5px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.search-container button {
+    padding: 5px 10px;
+    background-color: #0e0d0d;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-left: 5px;
+    border-radius: 4px;
+}
+
+.search-container button:hover {
+    background-color: #f9fdfa;
+}
+
+/* Banner */
+.meBanner {
+    text-align: center;
+    padding: 150px 20px 50px;
+    min-height: 350px;
+    background: #eff3ef url('images/aboutMeBanner.png') no-repeat center/cover;
+    color: white;
+}
+
+.section-divider {
+    border: 0;
+    height: 2px;
+    background: #C9A66B;
+    
+}
+
+/* General content */
+
+:root {
+    --cream: #F6EFE6;
+    --cream-light: #F6EFE6;
+    --wine: #5A1F33;
+    --gold: #C9A66B;
+    --plum-text: #2B1A1F;
+}
+
+body {
+    background: var(--cream);
+    color: var(--plum-text);
+}
+
+/* Intro */
+.about-intro {
+    max-width: 720px;
+    margin: 3rem auto 2.5rem;
+    padding: 0 1.5rem;
+    text-align: center;
+}
+
+.main-heading {
+    font-family: "Cormorant Garamond", "EB Garamond", Georgia, serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 600;
+    color: var(--wine);
+}
+
+.about-intro p {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin: 0 0 1rem;
+}
+
+/* Three boxes in a row */
+.info-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto 4rem;
+    padding: 0 1.5rem;
+    align-items: stretch;
+}
+
+.info-box {
+    background: var(--cream-light);
+    border: 1px solid var(--gold);
+    border-top: 6px solid var(--wine);
+    border-radius: 4px;
+    padding: 1.75rem 1.5rem;
+}
+
+.info-box h2 {
+    font-family: "Cormorant Garamond", "EB Garamond", Georgia, serif;
+    font-size: 1.7rem;
+    color: var(--wine);
+    margin: 0 0 1.25rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--gold);
+}
+
+.entry + .entry {
+    margin-top: 1.25rem;
+}
+
+.info-box h3 {
+    font-size: 0.98rem;
+    font-weight: 600;
+    line-height: 1.35;
+    margin: 0 0 0.2rem;
+}
+
+.meta {
+    font-size: 0.88rem;
+    color: var(--wine);
+    margin: 0 0 0.4rem;
+}
+
+.info-box ul {
+    margin: 0;
+    padding-left: 1.1rem;
+}
+
+.info-box li {
+    font-size: 0.93rem;
+    line-height: 1.55;
+    margin-bottom: 0.3rem;
+}
+
+/* Skills shown as small pills */
+.info-box ul.tags {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 0.4rem;
+}
+
+.info-box ul.tags li {
+    background: var(--wine);
+    color: #F4EDE8;
+    font-size: 0.82rem;
+    padding: 0.25rem 0.7rem;
+    border-radius: 999px;
+    margin: 0;
+}
+
+/* Stack the boxes on tablets and phones */
+@media (max-width: 900px) {
+    .info-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+
+.page-intro {
+    max-width: 720px;
+    margin: 3rem auto 2rem;
+    padding: 0 1.5rem;
+    text-align: center;
+}
+.page-intro p { font-size: 1.05rem; line-height: 1.7; }
+
+.gold-rule {
+    width: 64px;
+    height: 3px;
+    background: var(--gold);
+    margin: 0.75rem auto 0;
+}
+
+/* One wide card per row */
+.project-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    max-width: 960px;
+    margin: 0 auto 4rem;
+    padding: 0 1.5rem;
+}
+
+/* Horizontal card: media on the left, text on the right */
+.project-card {
+    display: grid;
+    grid-template-columns: 1fr 300px;   /* text takes the space, images get 300px on the right */
+    gap: 1.75rem;
+    align-items: start;
+    background: var(--cream-light);
+    border: 1px solid var(--gold);
+    border-left: 6px solid var(--wine);
+    border-radius: 4px;
+    padding: 1.75rem 1.5rem;
+}
+.project-card.no-media {
+    grid-template-columns: 1fr;
+}
+
+.project-media { order: 2; }   /* moves the images to the right */
+
+.project-info {
+    font-size: 0.85rem;
+    color: var(--wine);
+    margin: 0 0 0.4rem;
+}
+
+.project-card h2 {
+    font-family: "Cormorant Garamond", "EB Garamond", Georgia, serif;
+    font-size: 1.6rem;
+    color: var(--wine);
+    margin: 0 0 0.75rem;
+}
+
+.project-card p { line-height: 1.6; margin: 0 0 0.75rem; }
+.project-card ul { padding-left: 1.1rem; margin: 0 0 1rem; }
+.project-card li { font-size: 0.93rem; line-height: 1.55; margin-bottom: 0.3rem; }
+
+/* Images */
+.project-media img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--gold);
+    border-radius: 4px;
+}
+
+.img-row { display: flex; gap: 0.6rem; }
+.img-row img { flex: 1; min-width: 0; }
+
+.img-stack { display: flex; flex-direction: column; gap: 0.75rem; }
+
+/* Tags */
+.project-card ul.tags {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0.5rem 0 0;
+}
+.project-card ul.tags li {
+    background: var(--wine);
+    color: #F4EDE8;
+    font-size: 0.82rem;
+    padding: 0.25rem 0.7rem;
+    border-radius: 999px;
+    margin: 0;
+}
+
+/* Buttons */
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 1.1rem;
+}
+.project-link {
+    padding: 0.55rem 1.1rem;
+    background: var(--wine);
+    color: #F4EDE8;
+    text-decoration: none;
+    border: 1px solid var(--gold);
+    border-radius: 4px;
+    font-size: 0.92rem;
+}
+.project-link:hover,
+.project-link:focus-visible { background: #3A1220; }
+
+.project-link.secondary {
+    background: transparent;
+    color: var(--wine);
+    border: 1px solid var(--wine);
+}
+.project-link.secondary:hover { background: var(--wine); color: #F4EDE8; }
+
+/* Phones and small tablets: media goes above the text */
+@media (max-width: 700px) {
+    .project-card { grid-template-columns: 1fr; }
+}
+
+
+
+
+/* Coursework */
+.coursework,
+.coming-soon {
+    max-width: 1000px;
+    margin: 0 auto 3.5rem;
+    padding: 0 1.5rem;
+}
+.coursework h2,
+.coming-soon h2 {
+    font-family: "Cormorant Garamond", "EB Garamond", Georgia, serif;
+    color: var(--wine);
+    font-size: 1.8rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--gold);
+}
+.course-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+.course-box {
+    background: var(--cream-light);
+    border: 1px solid var(--gold);
+    border-radius: 4px;
+    padding: 1.25rem 1.5rem;
+}
+.course-box h3 { margin: 0 0 0.4rem; color: var(--wine); font-size: 1.05rem; }
+.course-box p { margin: 0; line-height: 1.6; font-size: 0.95rem; }
+
+/* In progress */
+.soon-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 1.25rem; }
+.soon-card {
+    border: 2px dashed var(--gold);
+    border-radius: 4px;
+    padding: 1rem 1.1rem;
+}
+.soon-card h3 { margin: 0 0 0.3rem; font-size: 1rem; color: var(--wine); }
+.soon-card p { margin: 0; font-size: 0.88rem; line-height: 1.5; }
+
+@media (max-width: 900px) {
+    .project-grid,
+    .course-row { grid-template-columns: 1fr; }
+    .soon-row { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 520px) {
+    .soon-row { grid-template-columns: 1fr; }
+}
