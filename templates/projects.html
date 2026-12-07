@@ -10,20 +10,29 @@
 
 <section class="project-grid">
 
-    <article class="project-card no-media">
+     <!-- Non-profit website -->
+    <article class="project-card">
+        <div class="project-media">
+            <div class="img-stack">
+                <img class= "project-media3" src="{{ url_for('static', filename='images/website2.png') }}"
+                     alt="Home page of the fictional non-profit organisation website">
+                <img class= "project-media3" src="{{ url_for('static', filename='images/website3.png') }}"
+                     alt="Inner page of the non-profit organisation website">
+            </div>
+        </div>
         <div class="project-body">
-            <p class="project-info">Python | BSc IT, Year 2 | Data Structures and Algorithms</p>
-            <h2>SafeRoute Incident and Vehicle System</h2>
-            <p>A Python solution for a fictional road-safety company that takes in incident reports and looks up vehicles. The brief asked for the right data structure to be chosen for each requirement.</p>
+            <p class="project-info">Website | Higher Certificate | Individual final project</p>
+            <h2>Fictional Non-Profit Organisation Website</h2>
+            <p>A multi-page website I designed and built on my own for a fictional non-profit organisation.</p>
             <ul>
-                <li>Critical incidents are always dispatched before routine ones, and incidents of the same priority are dispatched in the order they arrived</li>
-                <li>Built with a heap-based priority queue and hash tables, including collision handling</li>
-                <li>Detects and handles three error situations, with test cases for normal and failure conditions</li>
-                <li><strong>Project mark: 88%</strong></li>
+                <li>Planned the pages and navigation myself</li>
+                <li>Focused on a user-friendly design with accessible features</li>
+                <li>Includes a navigation bar, social media links, a volunteer sign-up form, detailed inner pages and a footer</li>
             </ul>
-            <ul class="tags"><li>Python</li><li>Data structures</li><li>Testing</li></ul>
+            <ul class="tags"><li>HTML5</li><li>CSS</li></ul>
             <div class="project-links">
-                <a class="project-link" href="https://github.com/TH57842/SafeRoute-Incident-and-Vehicle-System.git">View on GitHub</a>
+                <a class="project-link" href="https://th57842.github.io/Non-profit-organisation-Website/">View live site</a>
+                <a class="project-link secondary" href="https://github.com/TH57842/Non-profit-organisation-Website.git">View on GitHub</a>
             </div>
         </div>
     </article>
@@ -31,8 +40,12 @@
     <!-- Student Grade Calculator -->
     <article class="project-card">
         <div class="project-media">
-            <img src="{{ url_for('static', filename='images/mainMenu.png') }}"
+            <div class="img-stack">
+            <img class= "project-media1" src="{{ url_for('static', filename='images/mainMenu1.png') }}"
                  alt="Main menu of the Student Grade Calculator, with buttons to capture, view, search and close">
+            <img class= "project-media12" src="{{ url_for('static', filename='images/mainMenu.png') }}"
+                 alt="Main menu of the Student Grade Calculator, with buttons to capture, view, search and close">
+        </div>
         </div>
         <div class="project-body">
             <p class="project-info">Python | BSc IT, Year 2 | Programming in Python</p>
@@ -55,9 +68,9 @@
     <article class="project-card">
         <div class="project-media">
             <div class="img-row">
-                <img src="{{ url_for('static', filename='images/app.png') }}"
+                <img class= "project-media2" src="{{ url_for('static', filename='images/app.png') }}"
                      alt="Home screen of the mobile app, showing a list of courses and a navigation bar at the bottom">
-                <img src="{{ url_for('static', filename='images/app2.png') }}"
+                <img class= "project-media2" src="{{ url_for('static', filename='images/app2.png') }}"
                      alt="Course details screen of the mobile app, with a navigation bar at the bottom">
             </div>
         </div>
@@ -79,29 +92,22 @@
         </div>
     </article>
 
-    <!-- Non-profit website -->
-    <article class="project-card">
-        <div class="project-media">
-            <div class="img-stack">
-                <img src="{{ url_for('static', filename='images/website2.png') }}"
-                     alt="Home page of the fictional non-profit organisation website">
-                <img src="{{ url_for('static', filename='images/website3.png') }}"
-                     alt="Inner page of the non-profit organisation website">
-            </div>
-        </div>
+
+
+    <article class="project-card no-media">
         <div class="project-body">
-            <p class="project-info">Website | Higher Certificate | Individual final project</p>
-            <h2>Fictional Non-Profit Organisation Website</h2>
-            <p>A multi-page website I designed and built on my own for a fictional non-profit organisation.</p>
+            <p class="project-info">Python | BSc IT, Year 2 | Data Structures and Algorithms</p>
+            <h2>SafeRoute Incident and Vehicle System</h2>
+            <p>A Python solution for a fictional road-safety company that takes in incident reports and looks up vehicles. The brief asked for the right data structure to be chosen for each requirement.</p>
             <ul>
-                <li>Planned the pages and navigation myself</li>
-                <li>Focused on a user-friendly design with accessible features</li>
-                <li>Includes a navigation bar, social media links, a volunteer sign-up form, detailed inner pages and a footer</li>
+                <li>Critical incidents are always dispatched before routine ones, and incidents of the same priority are dispatched in the order they arrived</li>
+                <li>Built with a heap-based priority queue and hash tables, including collision handling</li>
+                <li>Detects and handles three error situations, with test cases for normal and failure conditions</li>
+                <li><strong>Received: 88%</strong></li>
             </ul>
-            <ul class="tags"><li>HTML5</li><li>CSS</li></ul>
+            <ul class="tags"><li>Python</li><li>Data structures</li><li>Testing</li></ul>
             <div class="project-links">
-                <a class="project-link" href="https://th57842.github.io/Non-profit-organisation-Website/">View live site</a>
-                <a class="project-link secondary" href="https://github.com/TH57842/Non-profit-organisation-Website.git">View on GitHub</a>
+                <a class="project-link" href="https://github.com/TH57842/SafeRoute-Incident-and-Vehicle-System.git">View on GitHub</a>
             </div>
         </div>
     </article>
