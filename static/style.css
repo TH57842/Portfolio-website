@@ -367,13 +367,11 @@ body {
 
 
 /* Coursework */
-.coursework,
 .coming-soon {
     max-width: 1000px;
     margin: 0 auto 3.5rem;
     padding: 0 1.5rem;
 }
-.coursework h2,
 .coming-soon h2 {
     font-family: "Cormorant Garamond", "EB Garamond", Georgia, serif;
     color: var(--wine);
@@ -381,15 +379,6 @@ body {
     padding-bottom: 0.4rem;
     border-bottom: 1px solid var(--gold);
 }
-.course-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
-.course-box {
-    background: var(--cream-light);
-    border: 1px solid var(--gold);
-    border-radius: 4px;
-    padding: 1.25rem 1.5rem;
-}
-.course-box h3 { margin: 0 0 0.4rem; color: var(--wine); font-size: 1.05rem; }
-.course-box p { margin: 0; line-height: 1.6; font-size: 0.95rem; }
 
 /* In progress */
 .soon-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 1.25rem; }
@@ -409,3 +398,22 @@ body {
 @media (max-width: 520px) {
     .soon-row { grid-template-columns: 1fr; }
 }
+
+.project-card1 {
+    display: grid;
+    grid-template-columns: 1fr 200px; 
+    gap: 1rem;
+    align-items: start;
+    background: var(--cream-light);
+    border: 1px solid var(--gold);
+    border-left: 6px solid var(--wine);
+    border-radius: 4px;
+    padding: 1rem 1.5rem;
+    max-width: 600px; 
+    width: 100%;
+    margin: 0 auto; 
+}
+
+.project-card1 p { line-height: 1.5; margin: 0 0 0.90rem; }
+.project-card1 ul { margin-left: 0 0 1rem; }
+.project-card1 li { font-size: 1rem; line-height: 1.55; margin-bottom: 0.3rem; }
